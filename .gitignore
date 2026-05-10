@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+data/uploads/
+data/inventory.json
+data/*.jpg
+data/*.png
+tmp_*.png
+
+.DS_Store
+Thumbs.db

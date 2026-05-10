@@ -1,0 +1,1562 @@
+[
+  {
+    "code": "ARK01-AR-001",
+    "name": "阿米娅",
+    "rarity": "AR",
+    "filename": "阿米娅-ARK01-AR-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-AR-001.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      177,
+      241,
+      333,
+      419
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-002",
+    "name": "焰影苇草",
+    "rarity": "AR",
+    "filename": "焰影苇草-ARK01-AR-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-AR-002.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      561,
+      258,
+      333,
+      402
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-003",
+    "name": "遥",
+    "rarity": "AR",
+    "filename": "遥-ARK01-AR-003.jpg",
+    "image_path": "data/cards/遥-ARK01-AR-003.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      944,
+      241,
+      336,
+      419
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-004",
+    "name": "流明",
+    "rarity": "AR",
+    "filename": "流明-ARK01-AR-004.jpg",
+    "image_path": "data/cards/流明-ARK01-AR-004.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      170,
+      799,
+      346,
+      430
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-005",
+    "name": "斯卡蒂",
+    "rarity": "AR",
+    "filename": "斯卡蒂-ARK01-AR-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-AR-005.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      561,
+      804,
+      333,
+      419
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "AR",
+    "filename": "归溟幽灵鲨-ARK01-AR-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-AR-006.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      944,
+      804,
+      334,
+      419
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "AR",
+    "filename": "歌蕾蒂娅-ARK01-AR-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-AR-007.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      177,
+      1367,
+      333,
+      419
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-AR-008",
+    "name": "乌尔比安",
+    "rarity": "AR",
+    "filename": "乌尔比安-ARK01-AR-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-AR-008.jpg",
+    "source": "Camera_XHS_17784048100131040g2sg31vr74af0ig805pv5.jpg",
+    "box": [
+      554,
+      1362,
+      346,
+      430
+    ],
+    "created_at": "2026-05-10T18:32:21"
+  },
+  {
+    "code": "ARK01-LR-001",
+    "name": "LR-001",
+    "rarity": "LR",
+    "filename": "LR-001-ARK01-LR-001.jpg",
+    "image_path": "data/cards/LR-001-ARK01-LR-001.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      63,
+      211,
+      283,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-002",
+    "name": "LR-002",
+    "rarity": "LR",
+    "filename": "LR-002-ARK01-LR-002.jpg",
+    "image_path": "data/cards/LR-002-ARK01-LR-002.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      386,
+      211,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-003",
+    "name": "LR-003",
+    "rarity": "LR",
+    "filename": "LR-003-ARK01-LR-003.jpg",
+    "image_path": "data/cards/LR-003-ARK01-LR-003.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      708,
+      211,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-004",
+    "name": "LR-004",
+    "rarity": "LR",
+    "filename": "LR-004-ARK01-LR-004.jpg",
+    "image_path": "data/cards/LR-004-ARK01-LR-004.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      63,
+      622,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-005",
+    "name": "LR-005",
+    "rarity": "LR",
+    "filename": "LR-005-ARK01-LR-005.jpg",
+    "image_path": "data/cards/LR-005-ARK01-LR-005.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      386,
+      622,
+      284,
+      308
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-006",
+    "name": "LR-006",
+    "rarity": "LR",
+    "filename": "LR-006-ARK01-LR-006.jpg",
+    "image_path": "data/cards/LR-006-ARK01-LR-006.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      708,
+      622,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-007",
+    "name": "LR-007",
+    "rarity": "LR",
+    "filename": "LR-007-ARK01-LR-007.jpg",
+    "image_path": "data/cards/LR-007-ARK01-LR-007.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      63,
+      1034,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-008",
+    "name": "LR-008",
+    "rarity": "LR",
+    "filename": "LR-008-ARK01-LR-008.jpg",
+    "image_path": "data/cards/LR-008-ARK01-LR-008.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      386,
+      1034,
+      277,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-009",
+    "name": "LR-009",
+    "rarity": "LR",
+    "filename": "LR-009-ARK01-LR-009.jpg",
+    "image_path": "data/cards/LR-009-ARK01-LR-009.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      708,
+      1034,
+      284,
+      307
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-LR-010",
+    "name": "LR-010",
+    "rarity": "LR",
+    "filename": "LR-010-ARK01-LR-010.jpg",
+    "image_path": "data/cards/LR-010-ARK01-LR-010.jpg",
+    "source": "Camera_XHS_17784048120851040g2sg31vr74af0ig8g5pv5.jpg",
+    "box": [
+      1042,
+      566,
+      349,
+      491
+    ],
+    "created_at": "2026-05-10T18:32:30"
+  },
+  {
+    "code": "ARK01-MR-001",
+    "name": "歌蕾蒂娅",
+    "rarity": "MR",
+    "filename": "歌蕾蒂娅-ARK01-MR-001.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-MR-001.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      196,
+      229,
+      318,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-002",
+    "name": "幽灵鲨",
+    "rarity": "MR",
+    "filename": "幽灵鲨-ARK01-MR-002.jpg",
+    "image_path": "data/cards/幽灵鲨-ARK01-MR-002.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      558,
+      229,
+      318,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-003",
+    "name": "水月",
+    "rarity": "MR",
+    "filename": "水月-ARK01-MR-003.jpg",
+    "image_path": "data/cards/水月-ARK01-MR-003.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      919,
+      229,
+      319,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-004",
+    "name": "澄闪",
+    "rarity": "MR",
+    "filename": "澄闪-ARK01-MR-004.jpg",
+    "image_path": "data/cards/澄闪-ARK01-MR-004.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      196,
+      797,
+      318,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-005",
+    "name": "安洁莉娜",
+    "rarity": "MR",
+    "filename": "安洁莉娜-ARK01-MR-005.jpg",
+    "image_path": "data/cards/安洁莉娜-ARK01-MR-005.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      557,
+      796,
+      319,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-006",
+    "name": "艾雅法拉",
+    "rarity": "MR",
+    "filename": "艾雅法拉-ARK01-MR-006.jpg",
+    "image_path": "data/cards/艾雅法拉-ARK01-MR-006.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      919,
+      796,
+      319,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-007",
+    "name": "格拉尼",
+    "rarity": "MR",
+    "filename": "格拉尼-ARK01-MR-007.jpg",
+    "image_path": "data/cards/格拉尼-ARK01-MR-007.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      196,
+      1364,
+      319,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-MR-008",
+    "name": "斯卡蒂",
+    "rarity": "MR",
+    "filename": "斯卡蒂-ARK01-MR-008.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-MR-008.jpg",
+    "source": "Camera_XHS_17784048179111040g2sg31vr74af0iga05pv5.jpg",
+    "box": [
+      557,
+      1364,
+      319,
+      423
+    ],
+    "created_at": "2026-05-10T18:32:53"
+  },
+  {
+    "code": "ARK01-PTR-001",
+    "name": "PTR-001",
+    "rarity": "PTR",
+    "filename": "PTR-001-ARK01-PTR-001.jpg",
+    "image_path": "data/cards/PTR-001-ARK01-PTR-001.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      176,
+      208,
+      341,
+      455
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-PTR-002",
+    "name": "PTR-002",
+    "rarity": "PTR",
+    "filename": "PTR-002-ARK01-PTR-002.jpg",
+    "image_path": "data/cards/PTR-002-ARK01-PTR-002.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      564,
+      208,
+      342,
+      455
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-PTR-003",
+    "name": "PTR-003",
+    "rarity": "PTR",
+    "filename": "PTR-003-ARK01-PTR-003.jpg",
+    "image_path": "data/cards/PTR-003-ARK01-PTR-003.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      952,
+      208,
+      342,
+      455
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-PTR-004",
+    "name": "PTR-004",
+    "rarity": "PTR",
+    "filename": "PTR-004-ARK01-PTR-004.jpg",
+    "image_path": "data/cards/PTR-004-ARK01-PTR-004.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      176,
+      818,
+      342,
+      454
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-PTR-005",
+    "name": "PTR-005",
+    "rarity": "PTR",
+    "filename": "PTR-005-ARK01-PTR-005.jpg",
+    "image_path": "data/cards/PTR-005-ARK01-PTR-005.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      564,
+      818,
+      342,
+      454
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-PTR-006",
+    "name": "PTR-006",
+    "rarity": "PTR",
+    "filename": "PTR-006-ARK01-PTR-006.jpg",
+    "image_path": "data/cards/PTR-006-ARK01-PTR-006.jpg",
+    "source": "Camera_XHS_17784048139461040g2sg31vr74af0ig905pv5.jpg",
+    "box": [
+      952,
+      818,
+      342,
+      454
+    ],
+    "created_at": "2026-05-10T18:32:37"
+  },
+  {
+    "code": "ARK01-SC-001L5",
+    "name": "ARK01-SC-001L5",
+    "rarity": "SC",
+    "filename": "ARK01-SC-001L5-ARK01-SC-001L5.jpg",
+    "image_path": "data/cards/ARK01-SC-001L5-ARK01-SC-001L5.jpg",
+    "source": "Camera_XHS_17784048077871040g2sg31vr74af0ig7g5pv5.jpg",
+    "box": [
+      148,
+      1006,
+      1150,
+      829
+    ],
+    "created_at": "2026-05-10T18:32:19"
+  },
+  {
+    "code": "ARK01-SC-002L5",
+    "name": "ARK01-SC-002L5",
+    "rarity": "SC",
+    "filename": "ARK01-SC-002L5-ARK01-SC-002L5.jpg",
+    "image_path": "data/cards/ARK01-SC-002L5-ARK01-SC-002L5.jpg",
+    "source": "Camera_XHS_17784048077871040g2sg31vr74af0ig7g5pv5.jpg",
+    "box": [
+      152,
+      245,
+      1136,
+      749
+    ],
+    "created_at": "2026-05-10T18:32:19"
+  },
+  {
+    "code": "ARK01-SE-001",
+    "name": "阿米娅",
+    "rarity": "SE",
+    "filename": "阿米娅-ARK01-SE-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-SE-001.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      145,
+      222,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-002",
+    "name": "焰影苇草",
+    "rarity": "SE",
+    "filename": "焰影苇草-ARK01-SE-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-SE-002.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      544,
+      222,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-003",
+    "name": "遥",
+    "rarity": "SE",
+    "filename": "遥-ARK01-SE-003.jpg",
+    "image_path": "data/cards/遥-ARK01-SE-003.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      944,
+      222,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-004",
+    "name": "流明",
+    "rarity": "SE",
+    "filename": "流明-ARK01-SE-004.jpg",
+    "image_path": "data/cards/流明-ARK01-SE-004.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      145,
+      788,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-005",
+    "name": "斯卡蒂",
+    "rarity": "SE",
+    "filename": "斯卡蒂-ARK01-SE-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-SE-005.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      544,
+      788,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "SE",
+    "filename": "归溟幽灵鲨-ARK01-SE-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-SE-006.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      944,
+      788,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "SE",
+    "filename": "歌蕾蒂娅-ARK01-SE-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-SE-007.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      145,
+      1354,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SE-008",
+    "name": "乌尔比安",
+    "rarity": "SE",
+    "filename": "乌尔比安-ARK01-SE-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-SE-008.jpg",
+    "source": "Camera_XHS_17784048037401040g2sg31vr74af0ig705pv5.jpg",
+    "box": [
+      544,
+      1354,
+      352,
+      422
+    ],
+    "created_at": "2026-05-10T18:32:16"
+  },
+  {
+    "code": "ARK01-SGR-001",
+    "name": "阿米娅",
+    "rarity": "SGR",
+    "filename": "阿米娅-ARK01-SGR-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-SGR-001.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      37,
+      184,
+      219,
+      309
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-002",
+    "name": "焰影苇草",
+    "rarity": "SGR",
+    "filename": "焰影苇草-ARK01-SGR-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-SGR-002.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      285,
+      184,
+      220,
+      309
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-003",
+    "name": "遥",
+    "rarity": "SGR",
+    "filename": "遥-ARK01-SGR-003.jpg",
+    "image_path": "data/cards/遥-ARK01-SGR-003.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      534,
+      184,
+      220,
+      309
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-004",
+    "name": "流明",
+    "rarity": "SGR",
+    "filename": "流明-ARK01-SGR-004.jpg",
+    "image_path": "data/cards/流明-ARK01-SGR-004.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      36,
+      598,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-005",
+    "name": "斯卡蒂",
+    "rarity": "SGR",
+    "filename": "斯卡蒂-ARK01-SGR-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-SGR-005.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      285,
+      598,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "SGR",
+    "filename": "归溟幽灵鲨-ARK01-SGR-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-SGR-006.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      534,
+      598,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "SGR",
+    "filename": "歌蕾蒂娅-ARK01-SGR-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-SGR-007.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      36,
+      1011,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-008",
+    "name": "乌尔比安",
+    "rarity": "SGR",
+    "filename": "乌尔比安-ARK01-SGR-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-SGR-008.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      285,
+      1011,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-009",
+    "name": "森",
+    "rarity": "SGR",
+    "filename": "森-ARK01-SGR-009.jpg",
+    "image_path": "data/cards/森-ARK01-SGR-009.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      534,
+      1011,
+      220,
+      308
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-010",
+    "name": "林",
+    "rarity": "SGR",
+    "filename": "林-ARK01-SGR-010.jpg",
+    "image_path": "data/cards/林-ARK01-SGR-010.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      777,
+      184,
+      200,
+      311
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-011",
+    "name": "赫拉格",
+    "rarity": "SGR",
+    "filename": "赫拉格-ARK01-SGR-011.jpg",
+    "image_path": "data/cards/赫拉格-ARK01-SGR-011.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      1004,
+      184,
+      200,
+      311
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-012",
+    "name": "伊内丝",
+    "rarity": "SGR",
+    "filename": "伊内丝-ARK01-SGR-012.jpg",
+    "image_path": "data/cards/伊内丝-ARK01-SGR-012.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      1230,
+      184,
+      200,
+      311
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-013",
+    "name": "ARK01-SGR-013",
+    "rarity": "SGR",
+    "filename": "ARK01-SGR-013-ARK01-SGR-013.jpg",
+    "image_path": "data/cards/ARK01-SGR-013-ARK01-SGR-013.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      777,
+      600,
+      200,
+      311
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SGR-014",
+    "name": "黑",
+    "rarity": "SGR",
+    "filename": "黑-ARK01-SGR-014.jpg",
+    "image_path": "data/cards/黑-ARK01-SGR-014.jpg",
+    "source": "Camera_XHS_17784048238751040g2sg31vr74af0igbg5pv5.jpg",
+    "box": [
+      1004,
+      600,
+      200,
+      311
+    ],
+    "created_at": "2026-05-10T18:33:13"
+  },
+  {
+    "code": "ARK01-SP-001",
+    "name": "阿米娅",
+    "rarity": "SP",
+    "filename": "阿米娅-ARK01-SP-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-SP-001.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      175,
+      228,
+      339,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-002",
+    "name": "焰影苇草",
+    "rarity": "SP",
+    "filename": "焰影苇草-ARK01-SP-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-SP-002.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      559,
+      228,
+      339,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-003",
+    "name": "遥",
+    "rarity": "SP",
+    "filename": "遥-ARK01-SP-003.jpg",
+    "image_path": "data/cards/遥-ARK01-SP-003.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      944,
+      228,
+      339,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-004",
+    "name": "流明",
+    "rarity": "SP",
+    "filename": "流明-ARK01-SP-004.jpg",
+    "image_path": "data/cards/流明-ARK01-SP-004.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      175,
+      801,
+      339,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-005",
+    "name": "斯卡蒂",
+    "rarity": "SP",
+    "filename": "斯卡蒂-ARK01-SP-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-SP-005.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      560,
+      801,
+      338,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "SP",
+    "filename": "归溟幽灵鲨-ARK01-SP-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-SP-006.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      944,
+      801,
+      339,
+      428
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "SP",
+    "filename": "歌蕾蒂娅-ARK01-SP-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-SP-007.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      175,
+      1375,
+      339,
+      427
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SP-008",
+    "name": "乌尔比安",
+    "rarity": "SP",
+    "filename": "乌尔比安-ARK01-SP-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-SP-008.jpg",
+    "source": "Camera_XHS_17784048158501040g2sg31vr74af0ig9g5pv5.jpg",
+    "box": [
+      560,
+      1375,
+      338,
+      427
+    ],
+    "created_at": "2026-05-10T18:32:44"
+  },
+  {
+    "code": "ARK01-SSR-001",
+    "name": "阿米娅",
+    "rarity": "SSR",
+    "filename": "阿米娅-ARK01-SSR-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-SSR-001.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      226,
+      207,
+      325,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-002",
+    "name": "焰影苇草",
+    "rarity": "SSR",
+    "filename": "焰影苇草-ARK01-SSR-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-SSR-002.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      594,
+      207,
+      326,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-003",
+    "name": "遥",
+    "rarity": "SSR",
+    "filename": "遥-ARK01-SSR-003.jpg",
+    "image_path": "data/cards/遥-ARK01-SSR-003.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      963,
+      207,
+      325,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-004",
+    "name": "流明",
+    "rarity": "SSR",
+    "filename": "流明-ARK01-SSR-004.jpg",
+    "image_path": "data/cards/流明-ARK01-SSR-004.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      226,
+      782,
+      325,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-005",
+    "name": "斯卡蒂",
+    "rarity": "SSR",
+    "filename": "斯卡蒂-ARK01-SSR-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-SSR-005.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      594,
+      782,
+      326,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "SSR",
+    "filename": "归溟幽灵鲨-ARK01-SSR-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-SSR-006.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      963,
+      782,
+      325,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "SSR",
+    "filename": "歌蕾蒂娅-ARK01-SSR-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-SSR-007.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      226,
+      1357,
+      325,
+      428
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-SSR-008",
+    "name": "乌尔比安",
+    "rarity": "SSR",
+    "filename": "乌尔比安-ARK01-SSR-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-SSR-008.jpg",
+    "source": "Camera_XHS_17784048278611040g2sg31vr74af0igcg5pv5.jpg",
+    "box": [
+      594,
+      1357,
+      325,
+      429
+    ],
+    "created_at": "2026-05-10T18:33:17"
+  },
+  {
+    "code": "ARK01-TR-001",
+    "name": "TR-001",
+    "rarity": "TR",
+    "filename": "TR-001-ARK01-TR-001.jpg",
+    "image_path": "data/cards/TR-001-ARK01-TR-001.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      268,
+      221,
+      280,
+      324
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-002",
+    "name": "TR-002",
+    "rarity": "TR",
+    "filename": "TR-002-ARK01-TR-002.jpg",
+    "image_path": "data/cards/TR-002-ARK01-TR-002.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      586,
+      221,
+      280,
+      325
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-003",
+    "name": "TR-003",
+    "rarity": "TR",
+    "filename": "TR-003-ARK01-TR-003.jpg",
+    "image_path": "data/cards/TR-003-ARK01-TR-003.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      904,
+      221,
+      280,
+      325
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-004",
+    "name": "TR-004",
+    "rarity": "TR",
+    "filename": "TR-004-ARK01-TR-004.jpg",
+    "image_path": "data/cards/TR-004-ARK01-TR-004.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      268,
+      656,
+      280,
+      323
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-005",
+    "name": "TR-005",
+    "rarity": "TR",
+    "filename": "TR-005-ARK01-TR-005.jpg",
+    "image_path": "data/cards/TR-005-ARK01-TR-005.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      586,
+      656,
+      280,
+      323
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-006",
+    "name": "TR-006",
+    "rarity": "TR",
+    "filename": "TR-006-ARK01-TR-006.jpg",
+    "image_path": "data/cards/TR-006-ARK01-TR-006.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      904,
+      656,
+      279,
+      323
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-007",
+    "name": "TR-007",
+    "rarity": "TR",
+    "filename": "TR-007-ARK01-TR-007.jpg",
+    "image_path": "data/cards/TR-007-ARK01-TR-007.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      265,
+      1081,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-008",
+    "name": "TR-008",
+    "rarity": "TR",
+    "filename": "TR-008-ARK01-TR-008.jpg",
+    "image_path": "data/cards/TR-008-ARK01-TR-008.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      586,
+      1081,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-009",
+    "name": "TR-009",
+    "rarity": "TR",
+    "filename": "TR-009-ARK01-TR-009.jpg",
+    "image_path": "data/cards/TR-009-ARK01-TR-009.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      907,
+      1081,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-010",
+    "name": "TR-010",
+    "rarity": "TR",
+    "filename": "TR-010-ARK01-TR-010.jpg",
+    "image_path": "data/cards/TR-010-ARK01-TR-010.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      265,
+      1490,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-011",
+    "name": "TR-011",
+    "rarity": "TR",
+    "filename": "TR-011-ARK01-TR-011.jpg",
+    "image_path": "data/cards/TR-011-ARK01-TR-011.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      586,
+      1490,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-TR-012",
+    "name": "TR-012",
+    "rarity": "TR",
+    "filename": "TR-012-ARK01-TR-012.jpg",
+    "image_path": "data/cards/TR-012-ARK01-TR-012.jpg",
+    "source": "Camera_XHS_17784048198011040g2sg31vr74af0igag5pv5.jpg",
+    "box": [
+      907,
+      1490,
+      283,
+      305
+    ],
+    "created_at": "2026-05-10T18:33:00"
+  },
+  {
+    "code": "ARK01-UR-001",
+    "name": "阿米娅",
+    "rarity": "UR",
+    "filename": "阿米娅-ARK01-UR-001.jpg",
+    "image_path": "data/cards/阿米娅-ARK01-UR-001.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      207,
+      206,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-002",
+    "name": "焰影苇草",
+    "rarity": "UR",
+    "filename": "焰影苇草-ARK01-UR-002.jpg",
+    "image_path": "data/cards/焰影苇草-ARK01-UR-002.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      581,
+      206,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-003",
+    "name": "遥",
+    "rarity": "UR",
+    "filename": "遥-ARK01-UR-003.jpg",
+    "image_path": "data/cards/遥-ARK01-UR-003.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      954,
+      206,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-004",
+    "name": "流明",
+    "rarity": "UR",
+    "filename": "流明-ARK01-UR-004.jpg",
+    "image_path": "data/cards/流明-ARK01-UR-004.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      207,
+      787,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-005",
+    "name": "斯卡蒂",
+    "rarity": "UR",
+    "filename": "斯卡蒂-ARK01-UR-005.jpg",
+    "image_path": "data/cards/斯卡蒂-ARK01-UR-005.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      581,
+      787,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-006",
+    "name": "归溟幽灵鲨",
+    "rarity": "UR",
+    "filename": "归溟幽灵鲨-ARK01-UR-006.jpg",
+    "image_path": "data/cards/归溟幽灵鲨-ARK01-UR-006.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      954,
+      787,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-007",
+    "name": "歌蕾蒂娅",
+    "rarity": "UR",
+    "filename": "歌蕾蒂娅-ARK01-UR-007.jpg",
+    "image_path": "data/cards/歌蕾蒂娅-ARK01-UR-007.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      207,
+      1369,
+      329,
+      433
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-UR-008",
+    "name": "乌尔比安",
+    "rarity": "UR",
+    "filename": "乌尔比安-ARK01-UR-008.jpg",
+    "image_path": "data/cards/乌尔比安-ARK01-UR-008.jpg",
+    "source": "Camera_XHS_17784048216841040g2sg31vr74af0igb05pv5.jpg",
+    "box": [
+      581,
+      1368,
+      329,
+      434
+    ],
+    "created_at": "2026-05-10T18:33:07"
+  },
+  {
+    "code": "ARK01-USR-001",
+    "name": "USR-001",
+    "rarity": "USR",
+    "filename": "USR-001-ARK01-USR-001.jpg",
+    "image_path": "data/cards/USR-001-ARK01-USR-001.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      286,
+      224,
+      269,
+      345
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-002",
+    "name": "USR-002",
+    "rarity": "USR",
+    "filename": "USR-002-ARK01-USR-002.jpg",
+    "image_path": "data/cards/USR-002-ARK01-USR-002.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      592,
+      225,
+      268,
+      344
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-003",
+    "name": "USR-003",
+    "rarity": "USR",
+    "filename": "USR-003-ARK01-USR-003.jpg",
+    "image_path": "data/cards/USR-003-ARK01-USR-003.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      898,
+      225,
+      269,
+      344
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-004",
+    "name": "USR-004",
+    "rarity": "USR",
+    "filename": "USR-004-ARK01-USR-004.jpg",
+    "image_path": "data/cards/USR-004-ARK01-USR-004.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      286,
+      686,
+      269,
+      344
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-005",
+    "name": "USR-005",
+    "rarity": "USR",
+    "filename": "USR-005-ARK01-USR-005.jpg",
+    "image_path": "data/cards/USR-005-ARK01-USR-005.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      592,
+      686,
+      269,
+      344
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-006",
+    "name": "USR-006",
+    "rarity": "USR",
+    "filename": "USR-006-ARK01-USR-006.jpg",
+    "image_path": "data/cards/USR-006-ARK01-USR-006.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      898,
+      686,
+      269,
+      344
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-007",
+    "name": "USR-007",
+    "rarity": "USR",
+    "filename": "USR-007-ARK01-USR-007.jpg",
+    "image_path": "data/cards/USR-007-ARK01-USR-007.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      274,
+      1126,
+      272,
+      302
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-008",
+    "name": "USR-008",
+    "rarity": "USR",
+    "filename": "USR-008-ARK01-USR-008.jpg",
+    "image_path": "data/cards/USR-008-ARK01-USR-008.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      582,
+      1126,
+      272,
+      302
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-009",
+    "name": "USR-009",
+    "rarity": "USR",
+    "filename": "USR-009-ARK01-USR-009.jpg",
+    "image_path": "data/cards/USR-009-ARK01-USR-009.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      890,
+      1126,
+      271,
+      302
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-010",
+    "name": "USR-010",
+    "rarity": "USR",
+    "filename": "USR-010-ARK01-USR-010.jpg",
+    "image_path": "data/cards/USR-010-ARK01-USR-010.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      274,
+      1531,
+      260,
+      301
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-011",
+    "name": "USR-011",
+    "rarity": "USR",
+    "filename": "USR-011-ARK01-USR-011.jpg",
+    "image_path": "data/cards/USR-011-ARK01-USR-011.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      582,
+      1530,
+      271,
+      302
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  },
+  {
+    "code": "ARK01-USR-012",
+    "name": "USR-012",
+    "rarity": "USR",
+    "filename": "USR-012-ARK01-USR-012.jpg",
+    "image_path": "data/cards/USR-012-ARK01-USR-012.jpg",
+    "source": "Camera_XHS_17784048257831040g2sg31vr74af0igc05pv5.jpg",
+    "box": [
+      890,
+      1530,
+      271,
+      302
+    ],
+    "created_at": "2026-05-10T18:33:15"
+  }
+]

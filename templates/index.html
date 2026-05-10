@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>拆卡记录</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <h1>拆卡记录</h1>
+          <p id="lastUpdated">等待同步</p>
+        </div>
+        <div class="toolbar">
+          <button id="rebuildBtn" class="ghost" type="button">重建卡库</button>
+          <button id="resetBtn" class="danger" type="button">清空数量</button>
+        </div>
+      </section>
+
+      <section class="panel upload-panel">
+        <form id="uploadForm" class="upload-form">
+          <label class="dropzone" for="imageInput">
+            <input id="imageInput" name="image" type="file" accept="image/*">
+            <span>选择或拖入本次拆卡图片</span>
+          </label>
+          <button id="scanBtn" type="submit">识别并记入</button>
+        </form>
+        <div id="scanResult" class="scan-result"></div>
+      </section>
+
+      <section class="metrics">
+        <article>
+          <strong id="libraryTotal">0</strong>
+          <span>卡库</span>
+        </article>
+        <article>
+          <strong id="ownedKinds">0</strong>
+          <span>已拆种类</span>
+        </article>
+        <article>
+          <strong id="ownedTotal">0</strong>
+          <span>总张数</span>
+        </article>
+      </section>
+
+      <section class="filters">
+        <input id="searchInput" type="search" placeholder="搜索名称或编号">
+        <select id="rarityFilter">
+          <option value="">全部稀有度</option>
+        </select>
+        <label class="toggle">
+          <input id="ownedOnly" type="checkbox">
+          <span>只看已拆</span>
+        </label>
+      </section>
+
+      <section id="cardGrid" class="card-grid"></section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
